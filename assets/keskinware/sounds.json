@@ -1,0 +1,12 @@
+{
+  "click": {
+    "sounds": [
+      "keskinware:click"
+    ]
+  },
+  "neverlose": {
+    "sounds": [
+      "keskinware:neverlose"
+    ]
+  }
+}

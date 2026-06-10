@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "keskinware",
+  "version": "2.1.1",
+
+  "name": "KeskinWare",
+  "description": "Million dollar hack",
+  "authors": [
+    "Skitttyy",
+    "mmmmax",
+    "hazel"
+  ],
+
+  "license": "CC0-1.0",
+  "icon": "assets/keskinware/logo.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.skitttyy.kami.impl.KamiMod"
+    ]
+  },
+  "mixins": [
+    "keskinware.mixins.json"
+  ],
+  "accessWidener": "keskinware.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.14.11",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": ""
+  }
+}
